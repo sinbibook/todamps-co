@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-29T03:05:01.490919627Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-29T03:10:51.629645324Z",
     "templateType": "trip_e",
     "propertyId": "01a241c9-93f7-7711-acc8-4c25e97b45e3",
     "homepageId": "01a2bf9a-71e3-7027-9e93-563703054c66"
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "todamps.co.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/14117",
     "ybsId": "",
     "tripPropertyId": "14117",
     "partnerType": "distributor_b",
@@ -1424,7 +1424,7 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "정겨운 풍경 속에 조용히 머무는 공간",
                 "images": [
                   {
                     "id": "01a2bf9d-a0b8-7d6c-9987-bb8109813e21",
@@ -1557,7 +1557,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "A QUIET ESCAPE"
               },
               "closing": {
                 "title": "A PEACEFUL COUNTRY STAY",
