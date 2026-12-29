@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-29T02:46:25.142420551Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-29T02:48:40.609322950Z",
     "templateType": "trip_e",
     "propertyId": "01a241c9-93f7-7711-acc8-4c25e97b45e3",
     "homepageId": "01a2bf9a-71e3-7027-9e93-563703054c66"
@@ -1552,11 +1552,20 @@
                 "description": ""
               },
               "closing": {
-                "title": "",
-                "images": [ ],
+                "title": "A PEACEFUL COUNTRY STAY",
+                "images": [
+                  {
+                    "id": "01a2bfb3-22a1-7e9e-b9f1-e4cfe4114e17",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_closing/1798512515752-8zdonz13qk.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "푸른 자연과 어우러진 정겨운 황토집에서\n따스한 햇살과 산들바람을 느끼며 쉬어가세요.\n어느새 마음까지 편안해지는 시골의 하루가 시작됩니다."
               },
               "essence": {
                 "title": "",
@@ -1565,7 +1574,7 @@
                     "id": "01a2bfb1-0efd-7fa9-9328-0acd48722d07",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512379517-6ueb98rbih.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "정겨운 시골 풍경 속 여유",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1573,7 +1582,7 @@
                     "id": "01a2bfb1-1359-7c2c-a668-fe0350b3655c",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512379418-rawxu2kx7v.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "여유로운 공간에서 즐기는 한끼",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1581,7 +1590,7 @@
                     "id": "01a2bfb1-1244-757f-bf22-501705775b56",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512378972-et8u0yfa46.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "은은한 불빛 아래 나누는 이야기",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1589,7 +1598,7 @@
                     "id": "01a2bfb1-12e2-70c2-a52c-44fcf8e424af",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512379507-iqhuia2mik.jpg",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "함께하는 여행의 추억",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1597,7 +1606,7 @@
                     "id": "01a2bfb1-133e-705f-aaf1-5f4d23cbac8d",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512379200-aw623wac0x.jpg",
                     "sortOrder": 4,
-                    "description": "",
+                    "description": "머무는 즐거움을 더하는 공간",
                     "isSelected": true,
                     "blockId": null
                   }
