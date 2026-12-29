@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.5.0",
-    "generatedAt": "2026-12-29T03:01:45.591796585Z",
+    "version": "1.6.0",
+    "generatedAt": "2026-12-29T03:03:31.692814193Z",
     "templateType": "trip_e",
     "propertyId": "01a241c9-93f7-7711-acc8-4c25e97b45e3",
     "homepageId": "01a2bf9a-71e3-7027-9e93-563703054c66"
@@ -1582,7 +1582,7 @@
                     "id": "01a2bfbf-19a9-7440-89fd-76df3c649ef6",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798513301598-qx2yt3lhwf.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "여유로운 공간에서 즐기는 한끼",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1595,8 +1595,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a2bfb1-12e2-70c2-a52c-44fcf8e424af",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798512379507-iqhuia2mik.jpg",
+                    "id": "01a2bfc0-bddc-713f-ba23-186df931505a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2bf9a-71e3-7027-9e93-563703054c66/index_essence/1798513408969-ebyamldl0h.jpg",
                     "sortOrder": 3,
                     "description": "함께하는 여행의 추억",
                     "isSelected": true,
